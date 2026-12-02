@@ -113,7 +113,7 @@ export const DetailView: React.FC<DetailViewProps> = ({ item, onBack }) => {
           </div>
 
           <div className="border-t border-slate-100 pt-3 flex items-start gap-3">
-            <div className="w-9 h-9 rounded-xl bg-slate-100 text-slate-600 flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 rounded-xl bg-yellow-50 text-yellow-700 border border-yellow-200 flex items-center justify-center shrink-0">
               <CalendarClock size={18} strokeWidth={2.1} aria-hidden="true" />
             </div>
             <div>
@@ -137,7 +137,7 @@ export const DetailView: React.FC<DetailViewProps> = ({ item, onBack }) => {
           </h3>
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-3 min-w-0">
-              <div className="w-10 h-10 rounded-full bg-blue-50 text-[#2563EB] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-full bg-emerald-50 text-[#059669] border border-emerald-200 flex items-center justify-center shrink-0">
                 <UserIcon size={19} strokeWidth={2.1} aria-hidden="true" />
               </div>
               <div className="min-w-0">
@@ -156,18 +156,18 @@ export const DetailView: React.FC<DetailViewProps> = ({ item, onBack }) => {
         {/* Kotak Peringatan Keamanan */}
         <aside
           aria-label="Peringatan keamanan verifikasi"
-          className="rounded-2xl bg-amber-50/90 border border-amber-200 p-3.5 flex items-start gap-3"
+          className="rounded-2xl bg-yellow-50/90 border border-yellow-300 p-3.5 flex items-start gap-3"
         >
           <ShieldAlert
             size={18}
-            className="text-amber-700 shrink-0 mt-0.5"
+            className="text-yellow-800 shrink-0 mt-0.5"
             aria-hidden="true"
           />
-          <div className="text-xs leading-relaxed text-amber-950">
+          <div className="text-xs leading-relaxed text-yellow-950">
             <p className="font-semibold mb-0.5">
               Verifikasi Keamanan Serah Terima
             </p>
-            <p className="text-amber-900">
+            <p className="text-yellow-900">
               Demi mencegah salah klaim, penemu berhak meminta pemilik
               menyebutkan ciri khusus barang (isi, stiker, atau bukti foto)
               sebelum barang diserahkan di area kampus.

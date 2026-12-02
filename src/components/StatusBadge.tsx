@@ -14,7 +14,7 @@ export const StatusBadge: React.FC<StatusBadgeProps> = ({
   if (status === 'Menunggu') {
     return (
       <span
-        className={`inline-flex items-center gap-1 rounded-md bg-blue-50 text-[#1D4ED8] border border-blue-200/80 font-medium whitespace-nowrap ${
+        className={`inline-flex items-center gap-1 rounded-md bg-blue-50 text-[#1D4ED8] border border-blue-200 font-medium whitespace-nowrap ${
           compact ? 'px-1.5 py-0.5 text-[11px]' : 'px-2.5 py-1 text-xs'
         }`}
       >
@@ -27,7 +27,7 @@ export const StatusBadge: React.FC<StatusBadgeProps> = ({
   if (status === 'Sedang Diklaim') {
     return (
       <span
-        className={`inline-flex items-center gap-1 rounded-md bg-amber-50 text-amber-800 border border-amber-200/80 font-medium whitespace-nowrap ${
+        className={`inline-flex items-center gap-1 rounded-md bg-yellow-50 text-yellow-900 border border-yellow-300 font-medium whitespace-nowrap ${
           compact ? 'px-1.5 py-0.5 text-[11px]' : 'px-2.5 py-1 text-xs'
         }`}
       >
@@ -43,7 +43,7 @@ export const StatusBadge: React.FC<StatusBadgeProps> = ({
 
   return (
     <span
-      className={`inline-flex items-center gap-1 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200/80 font-medium whitespace-nowrap ${
+      className={`inline-flex items-center gap-1 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200 font-medium whitespace-nowrap ${
         compact ? 'px-1.5 py-0.5 text-[11px]' : 'px-2.5 py-1 text-xs'
       }`}
     >

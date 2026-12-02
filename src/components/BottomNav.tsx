@@ -39,12 +39,18 @@ export const BottomNav: React.FC<BottomNavProps> = ({
               type="button"
               onClick={() => onNavigate(item.route)}
               aria-current={isActive ? 'page' : undefined}
-              className={`min-h-[44px] h-full flex flex-col items-center justify-center gap-0.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#2563EB] ${
+              className={`relative min-h-[44px] h-full flex flex-col items-center justify-center gap-0.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#2563EB] ${
                 isActive
                   ? 'text-[#2563EB]'
                   : 'text-slate-500 hover:text-slate-800'
               }`}
             >
+              {isActive && (
+                <span
+                  aria-hidden="true"
+                  className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-0.5 rounded-full bg-[#2563EB]"
+                />
+              )}
               <Icon size={20} strokeWidth={isActive ? 2.4 : 1.9} />
               <span
                 className={`text-[11px] leading-tight whitespace-nowrap ${

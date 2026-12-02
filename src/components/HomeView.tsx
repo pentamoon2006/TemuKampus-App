@@ -45,23 +45,39 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
   return (
     <div className="pb-24">
-      <header className="sticky top-0 z-30 h-[54px] bg-white/95 backdrop-blur-md border-b border-slate-200/80 px-4 flex items-center justify-between gap-3">
-        <div className="min-w-0">
-          <p className="text-[11px] font-medium text-slate-500 leading-none">
-            TemuKampus
-          </p>
-          <h1 className="text-base font-display font-bold text-slate-900 truncate mt-0.5">
-            Halo, {firstName}
-          </h1>
+      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div className="h-[52px] px-4 flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-8 h-8 rounded-lg overflow-hidden ring-1 ring-emerald-900/15 bg-[#163D2D] shrink-0">
+              <img
+                src="/assets/aistudio/image_e0c37241.png"
+                alt="Logo TemuKampus"
+                className="w-full h-full object-cover scale-[1.18]"
+              />
+            </div>
+            <div className="min-w-0">
+              <p className="text-[11px] font-semibold text-[#059669] leading-none">
+                TemuKampus
+              </p>
+              <h1 className="text-base font-display font-bold text-slate-900 truncate mt-0.5">
+                Halo, {firstName}
+              </h1>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={onGoSearch}
+            aria-label="Cari barang temuan"
+            className="min-w-[44px] min-h-[44px] -mr-2 rounded-xl flex items-center justify-center text-[#2563EB] hover:bg-blue-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
+          >
+            <Search size={20} strokeWidth={2.2} />
+          </button>
         </div>
-        <button
-          type="button"
-          onClick={onGoSearch}
-          aria-label="Cari barang temuan"
-          className="min-w-[44px] min-h-[44px] -mr-2 rounded-xl flex items-center justify-center text-slate-600 hover:text-[#2563EB] hover:bg-blue-50/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
-        >
-          <Search size={20} strokeWidth={2.1} />
-        </button>
+        <div className="h-0.5 w-full flex" aria-hidden="true">
+          <div className="flex-1 bg-[#10B981]" />
+          <div className="flex-1 bg-[#FACC15]" />
+          <div className="flex-1 bg-[#2563EB]" />
+        </div>
       </header>
 
       <div className="px-4 pt-3.5 space-y-3.5">
